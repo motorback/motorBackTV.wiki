@@ -9,13 +9,13 @@ Download Program Here: https://github.com/motorback/motorBackTV/releases
 ------------
 II. PC Requirements
 ------------
-OS: Windows 8 or newer (developed/tested on Windows 10) (Linux and MAC support pending)
-Java: Java 8 or newer  (developed/tested on Java 8)
-Browser: FireFox or Chrome
+- OS: Windows 8 or newer (developed/tested on Windows 10) (Linux and MAC support pending)
+- Java: Java 8 or newer  (developed/tested on Java 8)
+- Browser: FireFox or Chrome
 
 NOTE: Program Developed and Tested With Browser Installed At Default Locations...
-	C:\Program Files\Mozilla Firefox\firefox.exe
-	C:\Program Files (x86)\Google\Chrome\Application\chrome.exe
+- C:\Program Files\Mozilla Firefox\firefox.exe
+- C:\Program Files (x86)\Google\Chrome\Application\chrome.exe
 	
 ------------
 III. Quick Start Directions 
