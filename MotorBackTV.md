@@ -133,17 +133,17 @@ NOTE: 	TradingView Chart History Limits:
 -------------
 X. Program Setup
 -------------
-After Downloading "MotorBackTV_vX.XX.zip"
+**After Downloading "MotorBackTV_vX.XX.zip"**
 1. Unzip file to location of your choice.
 2. Install or verify the installation of either FireFox and/or Chrome web browser, preferrably in the default locations. 
 
-Acquire The Appropriate Web Driver
+**Acquire The Appropriate Web Driver**
 1. The web driver is used by the program to initialize and interface with the browser of choice.
 2. For Chrome, download the web driver from here: http://chromedriver.chromium.org/downloads
 3. For FireFox, download the web driver from here: https://github.com/mozilla/geckodriver/releases
 4. Store this file anywhere on the hard drive, the location will need to be referenced in "motorBackConfig.properties". For convenience, its reccomended to save in the MotorBack program folder.
 
-Complete "motorBackConfig.properties" Settings
+**Complete "motorBackConfig.properties" Settings**
 1. Enter license key where specified if sent one from motorbacktv@gmail.com, otherwise, leave blank for demo.
 2. Input URL of Trading View chart where specified.
 3. In the "pairLists" folder, create or modify a list of currency/stock pairs to be back tested. Use the provided sample lists as a guide for proper formatting to ensure the pair list is parsed accurately.
