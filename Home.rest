@@ -164,11 +164,9 @@ Complete "motorBackConfig.properties" Settings
 XI. Program Operation
 -------------
 1. Once setup is complete, double click the motorBackTV_vX.XX.jar file to start the program.
-2. The browser of choice should open a new window and eventually navigate to the given TradingView chart once the settings are 
-   parsed succesfully.
+2. The browser of choice should open a new window and eventually navigate to the given TradingView chart once the settings are parsed succesfully.
 3. When the chart is loaded, a small console window will appear with options for aborting back test and program status updates.
 4. While the back tests are processing, any manual interaction with the new browser window may cause errors and program exit.
-5. After test is complete, the console window will close. The browser window will also close depending on the setting in the
-   "motorBackConfig.properties" file for "closeBrowserUponTestCompletion".
+5. After test is complete, the console window will close. The browser window will also close depending on the setting in the "motorBackConfig.properties" file for "closeBrowserUponTestCompletion".
 6. The MS Excel Report Generator will be ready to import and process the new CSV files in the "motorBackOutputs" folder.
 7. Review the "motorBackRunLog.txt" file in the "motorBackOutputs" folder for a detailed summary of the back test process.
