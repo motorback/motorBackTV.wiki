@@ -145,14 +145,12 @@ Acquire The Appropriate Web Driver
 1. The web driver is used by the program to initialize and interface with the browser of choice.
 2. For Chrome, download the web driver from here: http://chromedriver.chromium.org/downloads
 3. For FireFox, download the web driver from here: https://github.com/mozilla/geckodriver/releases
-4. Store this file anywhere on the hard drive, the location will need to be referenced in "motorBackConfig.properties". For convenience,
-   its reccomended to save in the MotorBack program folder.
+4. Store this file anywhere on the hard drive, the location will need to be referenced in "motorBackConfig.properties". For convenience, its reccomended to save in the MotorBack program folder.
 
 Complete "motorBackConfig.properties" Settings
 1. Enter license key where specified if sent one from motorbacktv@gmail.com, otherwise, leave blank for demo.
 2. Input URL of Trading View chart where specified.
-3. In the "pairLists" folder, create or modify a list of currency/stock pairs to be back tested. Use the provided sample lists as a guide
-   for proper formatting to ensure the pair list is parsed accurately.
+3. In the "pairLists" folder, create or modify a list of currency/stock pairs to be back tested. Use the provided sample lists as a guide for proper formatting to ensure the pair list is parsed accurately.
 4. In the "candleLists" folder, create or modify a list of candle lengths (time frames) with a corresponding order size. Use the 
    provided sample lists as a guide for formatting.  This list of candle and order sizes will be back tested for each pair in the
    designated pair list.
