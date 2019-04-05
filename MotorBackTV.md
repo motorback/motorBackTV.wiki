@@ -28,29 +28,29 @@ Sample configuration options and files are provided to quickly get the program r
 ------------
 IV. File List
 ------------
-- motorBackConfig.properties		- Contains the setup configuration for each back test execution
-- motorBackReporter_v0.1_beta.xlsm	- MS Excel document capable of generating detailed report of back test results
-- motorBackTV_v0.1.2_beta.jar		- Program executable file, double click to initiate back test after configuration is complete
-- binanceUSDT.txt				- Sample list of USDT pairs		
-- binanceBTC.txt				- Sample list of BTC pairs
-- binanceETH.txt				- Sample list of ETH pairs
-- candleList1.txt				- Sample list of candle/ordersize
-- (6) *.csv files				- Sample CSV files that can be imported into the Excel Workbook
-- README.txt				- This file describing program contents and operations
-- folderStructureExample.JPG		- Folder structure example
+- **motorBackConfig.properties**		- Contains the setup configuration for each back test execution
+- **motorBackReporter_v0.1_beta.xlsm**	        - MS Excel document capable of generating detailed report of back test results
+- **motorBackTV_v0.1.2_beta.jar**		- Program executable file, double click to initiate back test after configuration is complete
+- **binanceUSDT.txt**				- Sample list of USDT pairs		
+- **binanceBTC.txt**				- Sample list of BTC pairs
+- **binanceETH.txt**				- Sample list of ETH pairs
+- **candleList1.txt**				- Sample list of candle/ordersize
+- **(6) .csv files**				- Sample CSV files that can be imported into the Excel Workbook
+- **README.txt**				- This file describing program contents and operations
+- **folderStructureExample.JPG**		- Folder structure example
 
-- chromedriver.exe		- NOT SUPPLIED - Required file for program use of the Chrome browser. 
+- **chromedriver.exe**		- NOT SUPPLIED - Required file for program use of the Chrome browser. 
 				      	         Download  here: http://chromedriver.chromium.org/downloads
-- geckdriver.exe		- NOT SUPPLIED - Required file for program use of the FireFox browser. 
+- **geckdriver.exe**		- NOT SUPPLIED - Required file for program use of the FireFox browser. 
 						 Download here: https://github.com/mozilla/geckodriver/releases
 -------------
 V. Folder List
 -------------
-- motorBackOutputs		- REQUIRED - Location of program output files which include four types of log files for - each test run.
-- pairLists			- Location of pair list files
-- candleLists			- Location of candle list files
-- chromedriver_win32		- NOT SUPPLIED - Location of chromedriver.exe which is used in conjunction with the Chrome browser
-- geckodriver-v0.23.0-win64   	- NOT SUPPLIED - Location of geckdriver.exe which is used in conjunction with the FireFox browser
+- **motorBackOutputs**		- REQUIRED - Location of program output files which include four types of log files for - each test run.
+- **pairLists**			- Location of pair list files
+- **candleLists**			- Location of candle list files
+- **chromedriver_win32**		- NOT SUPPLIED - Location of chromedriver.exe which is used in conjunction with the Chrome browser
+- **geckodriver-v0.23.0-win64**   	- NOT SUPPLIED - Location of geckdriver.exe which is used in conjunction with the FireFox browser
 
 -------------
 VI. Program Inputs
