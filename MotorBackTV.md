@@ -96,6 +96,16 @@ file can be imported into the supplied Excel Report Generator.  See sample CSV f
 file can be imported into the supplied Excel Report Generator.  See sample CSV files in "motorBackOutputs" folder.
 
 -------------
+VIII. MotorBackTV Console Screen
+-------------
+Double clicking the motorBackTV_vX.XX.jar file to open the MotorBackTV console screen. This window will serve as the main
+control center for configuring, starting, stopping back tests.  It contains two tabs, "Configuration" and "Live Options".
+
+**Configuration Tab**
+![MotorBack Config Tab](https://i1146.photobucket.com/albums/o538/motorbacktv/motorBack1_zpsoymxo4im.jpg)
+
+
+-------------
 VIII. Program Status and Live Options
 -------------
 After the program starts and initializes the browser window, a small status console will appear showing three cancel/abort options
@@ -142,7 +152,7 @@ X. Program Setup
 3. For FireFox, download the web driver from here: https://github.com/mozilla/geckodriver/releases
 4. Store this file anywhere on the hard drive, the location will need to be referenced in "motorBackConfig.properties". For convenience, its reccomended to save in the MotorBack program folder.
 
-**Complete "motorBackConfig.properties" Settings**
+**Review Configuration Settings**
 1. Enter license key where specified if sent one from motorbacktv@gmail.com, otherwise, leave blank for demo.
 2. Input URL of Trading View chart where specified.
 3. In the "pairLists" folder, create or modify a list of currency/stock pairs to be back tested. Use the provided sample lists as a guide for proper formatting to ensure the pair list is parsed accurately.
