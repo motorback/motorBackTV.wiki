@@ -102,11 +102,15 @@ Double clicking the motorBackTV_vX.XX.jar file to open the MotorBackTV console s
 control center for configuring, starting, stopping back tests.  It contains two tabs, "Configuration" and "Live Options".
 
 **Configuration Tab**
--Includes configuration properties of back tests and serves as a back test launch pad.
+
+Includes configuration properties of back tests and serves as a back test launch pad.
+
 ![MotorBack Config Tab](https://i1146.photobucket.com/albums/o538/motorbacktv/motorBack1_zpsoymxo4im.jpg)
 
 **Live Options Tab**
--The options become enabled when a back test is started. The bottom area captures the log info as it is generated during back testing.  This info info is also saved in the output of the motorBackRunLog file.
+
+The options become enabled when a back test is started. The bottom area captures the log info as it is generated during back testing.  This info info is also saved in the output of the motorBackRunLog file.
+
 ![MotorBackTV Live Options Tab](https://i1146.photobucket.com/albums/o538/motorbacktv/motorBack2_zpstkg26m3p.jpg)
 
 -------------
