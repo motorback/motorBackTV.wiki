@@ -22,9 +22,10 @@ III. Quick Start Directions
 (see README in zip file for detailed instructions)
 ------------
 Sample configuration options and files are provided to quickly get the program running once extracted on the users PC.
-1. Complete the browser choice properties section starting around "line 130" in the motorBackConfig.properties file.
-2. Set back test strategy starting around "line 200" in the "motorBackConfig.properties" file.
-3. Double click the motorBackTV_vX.XX.jar file to start the program.
+1. Double click the motorBackTV_vX.XX.jar file to open the program console window.
+2. Input the Trading View URL of desired chart and back test strategy for properties #1 and #10.
+3. Complete the browser choice properties #4 thru #8.
+4. Click "START BACK TEST" button at bottom of console window to start back testing.
 
 ------------
 IV. File List
@@ -48,18 +49,15 @@ IV. File List
 V. Folder List
 -------------
 - **motorBackOutputs**		- REQUIRED - Location of program output files which include four types of log files for - each test run.
-- **pairLists**			- Location of pair list files
-- **candleLists**			- Location of candle list files
-- **chromedriver_win32**		- NOT SUPPLIED - Location of chromedriver.exe which is used in conjunction with the Chrome browser
+- **pairLists**			- REQUIRED - Location of pair list files
+- **candleLists**		- REQUIRED - Location of candle list files
+- **chromedriver_win32**	- NOT SUPPLIED - Location of chromedriver.exe which is used in conjunction with the Chrome browser
 - **geckodriver-v0.23.0-win64**   	- NOT SUPPLIED - Location of geckdriver.exe which is used in conjunction with the FireFox browser
 
 -------------
 VI. Program Inputs
 -------------
-The program takes three files for input, a properties file, a pair list file and a candle/orderSize list file.  The text files are
-read by the program from top to the first blank/empty line.  Any text below this blank line will not effect the operation of the program
-and can be used to store alternate lists and notes. The program home directory is where the location of the autoBackTV_vX.XX.jar
-file is saved.
+The program takes three files for input, a properties file, a pair list file and a candle/orderSize list file.  The text files are read by the program from top to the first blank/empty line.  Any text below this blank line will not effect the operation of the program and can be used to store alternate lists and notes. The program home directory is where the location of the motorBackTV_vX.XX.jar file is saved.
 
 Properties File - This file contains the configuration options for each back test.
 
@@ -84,17 +82,17 @@ The program will output four files after each execution: motorBackRunLog, motorB
 motorBackTradeListData CSV file. Samples of these files are provided to help potential users setup the configuration options and test 
 the report generator.
 
-motorBackRunLog - Will include a step by step summary of the program actions and information attempting to describe encountered issues.
+**motorBackRunLog** - Will include a step by step summary of the program actions and information attempting to describe encountered issues.
 Any pair/candle combination that results in "NO DATA" in the "Strategy Tester" or as an invalid entry will be detected and skipped.
 These types of occurrences will be noted in this file for later review by the user.
 
-motorBackRunDataLog.txt - This is a read friendly data file that includes the data points stored in the "Overview" tab of 
+**motorBackRunDataLog.txt** - This is a read friendly data file that includes the data points stored in the "Overview" tab of 
 the "Strategy Tester" window.
 
-motorBackData.csv - This is a CSV output of the data points stored in the "Overview" tab of the "Strategy Tester" window.  This 
+**motorBackData.csv** - This is a CSV output of the data points stored in the "Overview" tab of the "Strategy Tester" window.  This 
 file can be imported into the supplied Excel Report Generator.  See sample CSV files in "motorBackOutputs" folder.
 
-motorBackTradeListData.csv - This is a CSV output of the data stored in the "List of Trades" tab of the "Strategy Tester" window.  This 
+**motorBackTradeListData.csv** - This is a CSV output of the data stored in the "List of Trades" tab of the "Strategy Tester" window.  This 
 file can be imported into the supplied Excel Report Generator.  See sample CSV files in "motorBackOutputs" folder.
 
 -------------
