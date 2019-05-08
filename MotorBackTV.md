@@ -135,6 +135,8 @@ limit for number of graphs that can be generated per worksheet is set at 100. Fo
 graphs will be split over multiple worksheets.  For example, a pair with 250 tested candles will require 3 worksheets. While the report
 is being generated, a progress bar will be shown with information displaying the progress status, pair by pair and candle by candle.
 
+![MotorBackTV Report Generator](https://i1146.photobucket.com/albums/o538/motorbacktv/motorBackExcel_zps3z1fyic2.jpg)
+
 NOTE: 	TradingView Chart History Limits:
 	Free account - 5,000 candles/bars are available for testing
 	Paid account - 10,000 candles/bars are available for testing
