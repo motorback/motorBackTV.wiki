@@ -108,6 +108,7 @@ Includes configuration properties of back tests and serves as a back test launch
 **Live Options Tab**
 The options become enabled when a back test is started. The bottom area captures the log info as it is generated during back testing.  This info info is also saved in the output of the motorBackRunLog file.
 ![MotorBackTV Live Options Tab](https://i1146.photobucket.com/albums/o538/motorbacktv/motorBack2_zpstkg26m3p.jpg)
+
 -------------
 VIII. Program Status and Live Options
 -------------
