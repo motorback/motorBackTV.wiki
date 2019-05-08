@@ -59,16 +59,16 @@ VI. Program Inputs
 -------------
 The program takes three files for input, a properties file, a pair list file and a candle/orderSize list file.  The text files are read by the program from top to the first blank/empty line.  Any text below this blank line will not effect the operation of the program and can be used to store alternate lists and notes. The program home directory is where the location of the motorBackTV_vX.XX.jar file is saved.
 
-Properties File - This file contains the configuration options for each back test.
+**Properties File** - This file contains the configuration options for each back test and is loaded into the console upon opening of program.
 
-Pair List - This file will be used to acquire the list of pairs that will be tested.  Currently, the format of each pair value can be
+**Pair List** - This file will be used to acquire the list of pairs that will be tested.  Currently, the format of each pair value can be
 read in the file as carriage-return separated values or comma separated values or a combination of both. Each pair can be a combination
 of the exchange and currency with a colon for separation (ex. "BINANCE:XRPUSDT") or just the currency (ex. XRPUSDT).  If only the
 currency is found, the exchange property in the configuration file will be used as the exchange.  The format of these pairs must be in
 the same format accepted in Trading View's pair search box or the pair will not be found and flagged as invalid. 
 See provided sample files.
 
-Candle/OrderSize List - This file will be used to acquire the list of candles and order sizes that will be tested. Currently, the format 
+**Candle/OrderSize List** - This file will be used to acquire the list of candles and order sizes that will be tested. Currently, the format 
 of each candle/orderSize value will be read in the file as comma separated values or carriage-return separated values or a combination of
 both. Each value must be a combination of a candle and order size, separated by a colon (ex. "candle=5:ordersize=100" = 5 minute candle 
 with 100 order size). The candle size value format must match what is acceptable by Trading View or it will not be recognized by Trading View, see below examples and the provided sample files.
