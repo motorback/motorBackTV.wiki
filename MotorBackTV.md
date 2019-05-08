@@ -18,8 +18,7 @@ NOTE: Program Developed and Tested With Browser Installed At Default Locations..
 - C:\Program Files (x86)\Google\Chrome\Application\chrome.exe
 	
 ------------
-III. Quick Start Directions 
-(see README in zip file for detailed instructions)
+III. Quick Start Directions
 ------------
 Sample configuration options and files are provided to quickly get the program running once extracted on the users PC.
 1. Double click the motorBackTV_vX.XX.jar file to open the program console window.
