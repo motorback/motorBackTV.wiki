@@ -123,12 +123,12 @@ three button options are given, "Create Trade Summary Report", "Create Trade Lis
 report type will be the creation of a "RawData" worksheet that basically stores the data from the imported CSV file, and separate 
 worksheets for each pair that is tested. See sample CSV files in "motorBackOutputs" folder.
 
-Create Trade Summary Report - Creates a report that summarizes the Trading View "Overview" tab which includes the data points
+**Create Trade Summary Report** - Creates a report that summarizes the Trading View "Overview" tab which includes the data points
 (Net Profit, Total Closed Trades, Percent Profitable, Profit Factor, Max Drawdown, Avg Trade, Avg No. of Bars In Trades) and
 basic graphs for each data point. For example, a test with 30 pairs and 30 candles will generate a workbook with 30 worksheets that 
 includes 210 graphs (7 graphs per worksheet).
 
-Create Trade List Report - Creates a report which summarizes the "List of Trades" tab data that includes the data and generated 
+**Create Trade List Report** - Creates a report which summarizes the "List of Trades" tab data that includes the data and generated 
 "Equity vs Drawdown" graphs, similar to ones that are shown in the "Overview" tab for each pair. For example, a test with 30 pairs and
 10 candles will generate a workbook with 30 worksheets and 300 graphs (10 graphs per worksheet). Due to Excel memory limitations, a
 limit for number of graphs that can be generated per worksheet is set at 100. For pairs with more than 100 tested candles, the generated
