@@ -109,17 +109,9 @@ Includes configuration properties of back tests and serves as a back test launch
 
 **Live Options Tab**
 
-The options become enabled when a back test is started. The bottom area captures the log info as it is generated during back testing.  This info info is also saved in the output of the motorBackRunLog file.
+The options become enabled when a back test is started showing three cancel/abort options (Stop After Current Pair, Stop After Current Candle, and ABORT NOW) and three status indicators (Current Pair, Current Candle, and Status).  Once a cancel option is clicked, depending on the custom "confirmationPrompt" setting, a prompt will show to confirm the action.  The bottom area captures the log info as it is generated during back testing. This info is also saved in the output of the motorBackRunLog file.
 
 ![MotorBackTV Live Options Tab](https://i1146.photobucket.com/albums/o538/motorbacktv/motorBack2_zpstkg26m3p.jpg)
-
--------------
-VIII. Program Status and Live Options
--------------
-After the program starts and initializes the browser window, a small status console will appear showing three cancel/abort options
-(Stop After Current Pair, Stop After Current Candle, and ABORT NOW) and three status indicators (Current Pair, Current Candle,
-and a information field with granular program statuses). Once a cancel option is clicked, depending on the custom "confirmationPrompt" 
-setting in the properties file, a prompt will show to confirm the action.
 
 -------------
 IX. MS Excel Report Generator
