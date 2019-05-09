@@ -154,27 +154,28 @@ X. Program Setup
 4. Store this file anywhere on the hard drive, the location will need to be referenced in "motorBackConfig.properties". For convenience, its reccomended to save in the MotorBack program folder.
 
 **Review Configuration Settings**
-1. Enter license key where specified if sent one from motorbacktv@gmail.com, otherwise, leave blank for demo.
-2. Input URL of Trading View chart where specified.
-3. In the "pairLists" folder, create or modify a list of currency/stock pairs to be back tested. Use the provided sample lists as a guide for proper formatting to ensure the pair list is parsed accurately.
-4. In the "candleLists" folder, create or modify a list of candle lengths (time frames) with a corresponding order size. Use the 
-   provided sample lists as a guide for formatting.  This list of candle and order sizes will be back tested for each pair in the
-   designated pair list.
-5. Complete browser settings for browser of choice.
-6. Set program behavior for closing browser window upon test completion or error, default is "true".
-7. Set default exchange to use if missing from pair list file.
-8. Set name of back test strategy to use. The name must be identical to how it is displayed in Trading View's strategy 
-   pull down selection to be properly selected.
-9. Review description of pair cycle, candle cycle, and properties window click delays. Set custom delays or leave as is. These may 
-   need to be increased later depending on browser speed.
+1. Double click the motorBackTV_vX.XX.jar file to open the MotorBackTV console window. A "Configuration" and a "Live Options" tab will be shown in the window. 
+2. The "Configuration" tab contains the settings used for each back test. Hover your cursor over the labels for more detailed information about a particular property. The "Live Options" tab contains three cancel/abort options, three lines of back test status indicators, and a back test run log console at the bottom that receives log information as the back test is in process.
+3. Input URL of Trading View chart where specified.
+4. In the "pairLists" folder, create or modify a list of currency/stock pairs to be back tested. Use the provided sample lists as a guide for proper formatting to ensure the pair list is parsed accurately. Click "Browse" button to locate this file.
+5. In the "candleLists" folder, create or modify a list of candle lengths (time frames) with a corresponding order size. Use the provided sample lists as a guide for formatting.  This list of candle and order sizes will be back tested for each pair in the designated pair list.
+6. In the "candleLists" folder, create or modify a list of candle lengths (time frames) with a corresponding order size. Use the provided sample lists as a guide for formatting.  This list of candle and order sizes will be back tested for each pair in the designated pair list. Click "Browse" button to find and store the location of this file.
+7. Set browser of choice.
+8. Complete browser settings for browser of choice.  Click "Browse" button to find and set the location of required files.  Hover your cursor over the labels for more detailed information for these settings.
+9. Set program behavior for closing browser window upon test completion or error, default is "true".
+10. Set default exchange to use if missing from pair list file.
+11. Set name of back test strategy to use. The name must be identical to how it is displayed in Trading View's strategy 
+pull down selection to be properly selected.
+12. Enter access key where specified if sent one from motorbacktv@gmail.com for beta testing, otherwise, leave blank for a demo to perform a max of 15 tests at a time. Send email to motorbacktv@gmail.com if interested in beta testing.
+13. Review description of pair cycle, candle cycle, and properties window click delays. Set custom delays or leave as is. These may need to be increased later depending on browser speed.  Hover your cursor over the labels for more detailed information for these settings.
    
 -------------
 XI. Program Operation
 -------------
-1. Once setup is complete, double click the motorBackTV_vX.XX.jar file to start the program.
-2. The browser of choice should open a new window and eventually navigate to the given TradingView chart once the settings are parsed succesfully.
-3. When the chart is loaded, a small console window will appear with options for aborting back test and program status updates.
-4. While the back tests are processing, any manual interaction with the new browser window may cause errors and program exit.
-5. After test is complete, the console window will close. The browser window will also close depending on the setting in the "motorBackConfig.properties" file for "closeBrowserUponTestCompletion".
+1. When settings are complete, click "START BACK TEST" and the "Live Options" tab will be activated and settings will be saved. Before the back tests begin, the configuration settings will be validated first.  If there is an issue, the field of the invalid setting will be highlighted in red. Hovering the cursor over the field will reveal directions on how to correct the setting.
+2. After successful validation, the browser of choice should open a new window and eventually navigate to the given TradingView chart once the settings are parsed successfully.
+3. When the chart is loaded, the "Live Options" tab will begin providing status updates.
+4. While the back tests are processing, any manual interaction with the new browser window may cause errors and the back test to stop.
+5. After testing is complete, you will be able to start another series of back tests. The browser window will also close depending on the setting for "closeBrowserUponTestCompletion".
 6. The MS Excel Report Generator will be ready to import and process the new CSV files in the "motorBackOutputs" folder.
 7. Review the "motorBackRunLog.txt" file in the "motorBackOutputs" folder for a detailed summary of the back test process.
