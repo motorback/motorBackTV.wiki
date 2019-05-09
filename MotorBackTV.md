@@ -138,9 +138,9 @@ is being generated, a progress bar will be shown with information displaying the
 
 ![MotorBackTV Report Generator2](https://i1146.photobucket.com/albums/o538/motorbacktv/motorBackExcel3_zpsmcv04wvu.jpg)
 
-NOTE: 	TradingView Chart History Limits:                                                                                                  
-	Free account - 5,000 candles/bars are available for testing
-	Paid account - 10,000 candles/bars are available for testing
+NOTE: TradingView Chart History Limits:                                                                                 
+        Free account - 5,000 candles/bars are available for testing                                                    
+        Paid account - 10,000 candles/bars are available for testing
 
 -------------
 X. Program Setup
