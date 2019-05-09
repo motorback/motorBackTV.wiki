@@ -81,7 +81,7 @@ The program will output four files after each execution: motorBackRunLog, motorB
 motorBackTradeListData CSV file. Samples of these files are provided to help potential users setup the configuration options and test 
 the report generator.
 
-**motorBackRunLog** - Will include a step by step summary of the program actions and information attempting to describe encountered issues.
+**motorBackRunLog.txt** - Will include a step by step summary of the program actions and information attempting to describe encountered issues.
 Any pair/candle combination that results in "NO DATA" in the "Strategy Tester" or as an invalid entry will be detected and skipped.
 These types of occurrences will be noted in this file for later review by the user.
 
