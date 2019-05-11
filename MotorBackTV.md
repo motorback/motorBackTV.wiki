@@ -167,7 +167,7 @@ X. Program Setup
 11. Set name of back test strategy to use. The name must be identical to how it is displayed in Trading View's strategy 
 pull down selection to be properly selected.
 12. Enter access key where specified if sent one from motorbacktv@gmail.com for beta testing, otherwise, leave blank for a demo to perform a max of 15 tests at a time. Send email to motorbacktv@gmail.com if interested in beta testing.
-13. Review description of pair cycle, candle cycle, and properties window click delays. Set custom delays or leave as is. These may need to be increased later depending on browser speed.  Hover your cursor over the labels for more detailed information for these settings.
+13. Review description of pair cycle, candle cycle, and properties window click delays. Set custom delays or leave as is. These may need to be increased later depending on browser speed. The delays are randomized within a range of +25% and -25% for the configured delay length.  Hover your cursor over the setting labels for more detailed information.
    
 -------------
 XI. Program Operation
@@ -176,6 +176,6 @@ XI. Program Operation
 2. After successful validation, the browser of choice should open a new window and eventually navigate to the given TradingView chart once the settings are parsed successfully.
 3. When the chart is loaded, the "Live Options" tab will begin providing status updates.
 4. While the back tests are processing, any manual interaction with the new browser window may cause errors and the back test to stop.
-5. After testing is complete, you will be able to start another series of back tests. The browser window will also close depending on the setting for "closeBrowserUponTestCompletion".
+5. After testing is complete, you will be able to modify settings and start another series of back tests from the "Configuration" tab. The browser window will also close depending on the setting for "closeBrowserUponTestCompletion".
 6. The MS Excel Report Generator will be ready to import and process the new CSV files in the "motorBackOutputs" folder.
 7. Review the "motorBackRunLog.txt" file in the "motorBackOutputs" folder for a detailed summary of the back test process.
