@@ -151,7 +151,7 @@ X. Program Setup
 1. The web driver is used by the program to initialize and interface with the browser of choice.
 2. For Chrome, download the web driver from here: http://chromedriver.chromium.org/downloads
 3. For FireFox, download the web driver from here: https://github.com/mozilla/geckodriver/releases
-4. Store this file anywhere on the hard drive, the location will need to be referenced in "motorBackConfig.properties". For convenience, its reccomended to save in the MotorBack program folder.
+4. Store this file anywhere on the hard drive, the location will need to be referenced in the MotorBackTV console "Configuration" tab. For convenience, its recommended to save in the MotorBackTV program folder.
 
 **Review Configuration Settings**
 1. Double click the motorBackTV_vX.XX.jar file to open the MotorBackTV console window. A "Configuration" and a "Live Options" tab will be shown in the window. 
