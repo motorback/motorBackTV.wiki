@@ -161,7 +161,7 @@ X. Program Setup
 5. In the "candleLists" folder, create or modify a list of candle lengths (time frames) with a corresponding order size. Use the provided sample lists as a guide for formatting.  This list of candle and order sizes will be back tested for each pair in the designated pair list. Click "Browse" button to find and store the location of this file.
 6. Set browser of choice.
 7. Complete browser settings for browser of choice.  Click "Browse" button to find and set the location of required files.  Hover your cursor over the labels for more detailed information for these settings.                                         
-- Get Chrome Profile Example                                                                                               
+* Get Chrome Profile Example                                                                                               
 ![chrome profile example](https://i1146.photobucket.com/albums/o538/motorbacktv/kuguklglu_zpsv1tctdwt.jpg)
 8. Set program behavior for closing browser window upon test completion or error, default is "true".
 9. Set default exchange to use if missing from pair list file.
