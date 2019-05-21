@@ -118,12 +118,14 @@ Supplied is a single MS Excel document capable of generating a detailed report o
 CSV files to import. This folder name must remain the same, if changed, a new one will be created. On the first tab of the Excel file,
 three button options are given, "Create Trade Summary Report", "Create Trade List Report", and "Reset Report". The result of each
 report type will be the creation of a "RawData" worksheet that basically stores the data from the imported CSV file, and separate 
-worksheets for each pair that is tested. See sample CSV files in "motorBackOutputs" folder.
+worksheets for each pair that is tested. See sample CSV files in "motorBackOutputs" folder.                                
+![reportMain](https://i1146.photobucket.com/albums/o538/motorbacktv/motorBackExcel0_zpsqgwhctk3.jpg)
 
 **Create Trade Summary Report** - Creates a report that summarizes the Trading View "Overview" tab which includes the data points
 (Net Profit, Total Closed Trades, Percent Profitable, Profit Factor, Max Drawdown, Avg Trade, Avg No. of Bars In Trades) and
 basic graphs for each data point. For example, a test with 30 pairs and 30 candles will generate a workbook with 30 worksheets that 
-includes 210 graphs (7 graphs per worksheet).
+includes 210 graphs (7 graphs per worksheet).                                                                             
+![tradeSummary](https://i1146.photobucket.com/albums/o538/motorbacktv/motorBackExcel4_zpsm58m3bs8.jpg)
 
 **Create Trade List Report** - Creates a report which summarizes the "List of Trades" tab data that includes the data and generated 
 "Equity vs Drawdown" graphs, similar to ones that are shown in the "Overview" tab for each pair. For example, a test with 30 pairs and
