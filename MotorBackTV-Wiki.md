@@ -162,7 +162,7 @@ pull down selection to be properly selected.
 5. In the "pairLists" folder, create or modify a list of currency/stock pairs to be back tested. Use the provided sample lists as a guide for proper formatting to ensure the pair list is parsed accurately. Click "Browse" button to locate this file.
 6. In the "candleLists" folder, create or modify a list of candle lengths (time frames) with a corresponding order size. Use the provided sample lists as a guide for formatting.  This list of candle and order sizes will be back tested for each pair in the designated pair list. Click "Browse" button to find and store the location of this file.
 7. Set browser of choice.
-8. Complete browser settings for browser of choice.  Click "Browse" button to find and set the location of required files.  Hover your cursor over the labels for more detailed information for these settings. See below chrome profile example.                                                                                                 
+8. Complete browser settings for browser of choice.  Click "Browse" button to find and set the location of required files.  Hover your cursor over the labels for more detailed information for these settings. See below two examples of acquiring the desired chrome profile.                                                                                                
 ![chrome profile example](https://i1146.photobucket.com/albums/o538/motorbacktv/kuguklglu_zpsv1tctdwt.jpg)
 9. Set program behavior for closing browser window upon test completion or error, default is "true".
 10. Set default exchange to use if missing from pair list file.
