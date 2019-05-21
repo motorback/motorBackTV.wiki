@@ -22,7 +22,7 @@ III. Quick Start Directions
 ------------
 Sample configuration options and files are provided to quickly get the program running once extracted on the users PC.
 1. Double click the motorBackTV_vX.XX.jar file to open the program console window.
-2. Input the Trading View URL of desired chart and back test strategy for properties #1 and #10.
+2. Input the Trading View URL of desired chart and back test strategy for properties #1 and #2.
 3. Complete the browser choice properties #4 thru #8.
 4. Click "START BACK TEST" button at bottom of console window to start back testing.
 
@@ -157,15 +157,15 @@ X. Program Setup
 1. Double click the motorBackTV_vX.XX.jar file to open the MotorBackTV console window. A "Configuration" and a "Live Options" tab will be shown in the window. 
 2. The "Configuration" tab contains the settings used for each back test. Hover your cursor over the labels for more detailed information about a particular property. The "Live Options" tab contains three cancel/abort options, three lines of back test status indicators, and a back test run log console at the bottom that receives log information as the back test is in process.
 3. Input URL of Trading View chart where specified.  Be sure that the desired back test settings of this chart are saved on trading view.  The only trading view back test settings that will be modified by this program is the "Order Size" within the "Properties" tab of the settings window.
-4. In the "pairLists" folder, create or modify a list of currency/stock pairs to be back tested. Use the provided sample lists as a guide for proper formatting to ensure the pair list is parsed accurately. Click "Browse" button to locate this file.
-5. In the "candleLists" folder, create or modify a list of candle lengths (time frames) with a corresponding order size. Use the provided sample lists as a guide for formatting.  This list of candle and order sizes will be back tested for each pair in the designated pair list. Click "Browse" button to find and store the location of this file.
-6. Set browser of choice.
-7. Complete browser settings for browser of choice.  Click "Browse" button to find and set the location of required files.  Hover your cursor over the labels for more detailed information for these settings. See below chrome profile example.                                                                                                 
-![chrome profile example](https://i1146.photobucket.com/albums/o538/motorbacktv/kuguklglu_zpsv1tctdwt.jpg)
-8. Set program behavior for closing browser window upon test completion or error, default is "true".
-9. Set default exchange to use if missing from pair list file.
-10. Set name of back test strategy to use. The name must be identical to how it is displayed in Trading View's strategy 
+4. Set name of back test strategy to use. The name must be identical to how it is displayed in Trading View's strategy 
 pull down selection to be properly selected.
+5. In the "pairLists" folder, create or modify a list of currency/stock pairs to be back tested. Use the provided sample lists as a guide for proper formatting to ensure the pair list is parsed accurately. Click "Browse" button to locate this file.
+6. In the "candleLists" folder, create or modify a list of candle lengths (time frames) with a corresponding order size. Use the provided sample lists as a guide for formatting.  This list of candle and order sizes will be back tested for each pair in the designated pair list. Click "Browse" button to find and store the location of this file.
+7. Set browser of choice.
+8. Complete browser settings for browser of choice.  Click "Browse" button to find and set the location of required files.  Hover your cursor over the labels for more detailed information for these settings. See below chrome profile example.                                                                                                 
+![chrome profile example](https://i1146.photobucket.com/albums/o538/motorbacktv/kuguklglu_zpsv1tctdwt.jpg)
+9. Set program behavior for closing browser window upon test completion or error, default is "true".
+10. Set default exchange to use if missing from pair list file.
 11. Enter access key where specified if sent one from motorbacktv@gmail.com for beta testing, otherwise, leave blank for a demo to perform a max of 15 tests at a time. Send email to motorbacktv@gmail.com if interested in beta testing.
 12. Review description of pair cycle, candle cycle, and properties window click delays. Set custom delays or leave as is. These may need to be increased later depending on browser speed. The delays are randomized within a range of +25% and -25% for the configured delay length.  Hover your cursor over the setting labels for more detailed information.
    
