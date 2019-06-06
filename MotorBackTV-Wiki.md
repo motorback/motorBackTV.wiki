@@ -9,7 +9,7 @@ Download Latest Program Release Here: https://github.com/motorback/motorBackTV/r
 ------------
 II. PC Requirements
 ------------
-- OS: Windows 8 or newer (developed/tested on Windows 10) (Linux and MAC support pending)
+- OS: Windows 7 or newer (developed/tested on Windows 10 / Windows Server 2012) (Linux and MAC support pending)
 - Java: Java 8 or newer  (developed/tested on Java 8)
 - Browser: FireFox or Chrome
 
