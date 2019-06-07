@@ -183,5 +183,6 @@ XI. Program Operation
 3. When the chart is loaded, the "Live Options" tab will begin providing status updates.
 4. While the back tests are processing, any manual interaction with the new browser window may cause errors and the back test to stop.
 5. After testing is complete, you will be able to modify settings and start another series of back tests from the "Configuration" tab. The browser window will also close depending on the setting for "closeBrowserUponTestCompletion".
+6. It is advised to close the browser window that was used for testing before starting another series of tests to prevent any issues. 
 6. The MS Excel Report Generator will be ready to import and process the new CSV files in the "motorBackOutputs" folder.
 7. Review the "motorBackRunLog.txt" file in the "motorBackOutputs" folder for a detailed summary of the back test process.
