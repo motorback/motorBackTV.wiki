@@ -104,7 +104,7 @@ control center for configuring, starting, stopping back tests.  It contains two 
 
 **Configuration Tab**                                                                                                    
 Includes configuration properties of back tests and serves as a back test launch pad.
-![MotorBack Config Tab](https://drive.google.com/open?id=1BnJztBV5aHfDPpltNxN2s4kXJSZTNMyn)
+
 ![MotorBack Config Tab](https://i1146.photobucket.com/albums/o538/motorbacktv/motorBack1_zpsoymxo4im.jpg)
 
 **Live Options Tab**                                                                                                    
