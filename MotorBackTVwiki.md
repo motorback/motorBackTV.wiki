@@ -41,7 +41,7 @@ IV. File List
 - **nysenasdaqUSD.txt**				- Sample list of NYSE and NASDAQ pairs
 - **candleList1.txt**				- Sample list of candle/ordersize
 - **(6) .csv files**				- Sample CSV files that can be imported into the Excel Workbook
-- **README.txt**				- This file describing program contents and operations
+- **README.txt**				- Brief program description of requirements and operations
 - **folderStructureExample.JPG**		- Folder structure example
 
 - **chromedriver.exe**		- NOT SUPPLIED - Required file for program use of the Chrome browser. 
