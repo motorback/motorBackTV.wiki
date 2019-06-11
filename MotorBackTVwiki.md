@@ -37,6 +37,8 @@ IV. File List
 - **binanceUSDT.txt**				- Sample list of USDT pairs		
 - **binanceBTC.txt**				- Sample list of BTC pairs
 - **binanceETH.txt**				- Sample list of ETH pairs
+- **fxUSD.txt**				        - Sample list of FOREX pairs
+- **nysenasdaqUSD.txt**				- Sample list of NYSE and NASDAQ pairs
 - **candleList1.txt**				- Sample list of candle/ordersize
 - **(6) .csv files**				- Sample CSV files that can be imported into the Excel Workbook
 - **README.txt**				- This file describing program contents and operations
