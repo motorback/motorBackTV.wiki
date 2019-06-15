@@ -31,7 +31,7 @@ Sample configuration options and files are provided to quickly get the program r
 ------------
 IV. File List
 ------------
-- **motorBackConfig.properties**		- Contains the saved configuration for each back test execution
+- **motorBackConfig.properties**		- Contains the saved back test configuration
 - **motorBackReporter_v0.1_beta.xlsm**	        - MS Excel document capable of generating detailed report of back test results
 - **motorBackTV_v0.2.0_beta.jar**		- Program executable file, double click to open configuration console and back test launcher
 - **binanceUSDT.txt**				- Sample list of USDT pairs		
