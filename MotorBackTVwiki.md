@@ -71,7 +71,7 @@ currency is found, the exchange property in the configuration file will be used 
 the same format accepted in Trading View's pair search box or the pair will not be found and flagged as invalid. 
 See provided sample files.
 
-![Pairs](https://drive.google.com/uc?id=1iosNlnwh6gw2uKp8MGIXWK98AUyX-uzX)
+![Pairs](https://drive.google.com/uc?id=1NmL3dJYTXYKyhTFKUFrSNzCfbE5rnCAN)
 <!--
 ![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)
 
