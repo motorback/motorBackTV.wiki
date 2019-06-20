@@ -73,7 +73,7 @@ See provided sample files.
 
 ![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)
 
-![BTCUSD Pairs](https://drive.google.com/uc?id=1r-3EnZOC7bSBViqGHXHNuzqwzt3oJ4z3)
+![BTCUSD Pairs](https://drive.google.com/uc?id=18BbvIXxrjFxZC1EQTbbI2FTMfo7W93TC)
 
 ![FOREX Pairs](https://drive.google.com/uc?id=1RpGvbr7SlVtAEDRJSro_1J-cR_4QbNEK)
 
