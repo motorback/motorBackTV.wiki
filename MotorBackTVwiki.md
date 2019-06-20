@@ -47,7 +47,16 @@ IV. File List
 - **chromedriver.exe**		- NOT SUPPLIED - Required file for program use of the Chrome browser. 
 				      	         Download  here: http://chromedriver.chromium.org/downloads
 - **geckdriver.exe**		- NOT SUPPLIED - Required file for program use of the FireFox browser. 
-						 Download here: https://github.com/mozilla/geckodriver/releases
+						 Download here: https://github.com/mozilla/geck
+
+![Candle Order Size List](https://drive.google.com/uc?id=1p7kMygILwog-ro6TZtjAfWU9-CmEES_a)
+
+![BTCUSD Pairs](https://drive.google.com/uc?id=1r-3EnZOC7bSBViqGHXHNuzqwzt3oJ4z3)
+
+![FOREX Pairs](https://drive.google.com/uc?id=1RpGvbr7SlVtAEDRJSro_1J-cR_4QbNEK)
+
+![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)odriver/releases
+
 -------------
 V. Folder List
 -------------
@@ -56,14 +65,6 @@ V. Folder List
 - **candleLists**		- REQUIRED - Location of candle list files
 - **chromedriver_win32**	- NOT SUPPLIED - Location of chromedriver.exe which is used in conjunction with the Chrome browser
 - **geckodriver-v0.23.0-win64**   	- NOT SUPPLIED - Location of geckdriver.exe which is used in conjunction with the FireFox browser
-
-![Candle Order Size List](https://drive.google.com/uc?id=1p7kMygILwog-ro6TZtjAfWU9-CmEES_a)
-
-![BTCUSD Pairs](https://drive.google.com/uc?id=1r-3EnZOC7bSBViqGHXHNuzqwzt3oJ4z3)
-
-![FOREX Pairs](https://drive.google.com/uc?id=1RpGvbr7SlVtAEDRJSro_1J-cR_4QbNEK)
-
-![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)
 
 -------------
 VI. Program Inputs
