@@ -85,6 +85,7 @@ with 100 order size). The candle size value format must match what is acceptable
 ![FOREX Pairs](https://drive.google.com/uc?id=1RpGvbr7SlVtAEDRJSro_1J-cR_4QbNEK)
 
 ![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)
+
 -------------
 VII. Program Outputs
 -------------
