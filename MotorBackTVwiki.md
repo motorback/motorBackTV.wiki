@@ -71,7 +71,7 @@ currency is found, the exchange property in the configuration file will be used 
 the same format accepted in Trading View's pair search box or the pair will not be found and flagged as invalid. 
 See provided sample files.
 
-![Candle Order Size List](https://drive.google.com/uc?id=1p7kMygILwog-ro6TZtjAfWU9-CmEES_a)
+![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)
 
 ![BTCUSD Pairs](https://drive.google.com/uc?id=1r-3EnZOC7bSBViqGHXHNuzqwzt3oJ4z3)
 
@@ -84,7 +84,7 @@ with 100 order size). The candle size value format must match what is acceptable
 - Digits for minutes, or first letter of the word for longer candles.
 - Examples: 1, 5, 30, 60, 1440, H, 2H, 6H, D, 5D, 3W, 6M
 
-![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)
+![Candle Order Size List](https://drive.google.com/uc?id=1p7kMygILwog-ro6TZtjAfWU9-CmEES_a)
 
 -------------
 VII. Program Outputs
