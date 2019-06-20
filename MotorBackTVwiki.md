@@ -71,13 +71,14 @@ currency is found, the exchange property in the configuration file will be used 
 the same format accepted in Trading View's pair search box or the pair will not be found and flagged as invalid. 
 See provided sample files.
 
-![Stocks](https://drive.google.com/uc?id=1iosNlnwh6gw2uKp8MGIXWK98AUyX-uzX)
-
+![Pairs](https://drive.google.com/uc?id=1iosNlnwh6gw2uKp8MGIXWK98AUyX-uzX)
+<!--
 ![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)
 
 ![BTCUSD Pairs](https://drive.google.com/uc?id=18BbvIXxrjFxZC1EQTbbI2FTMfo7W93TC)
 
 ![FOREX Pairs](https://drive.google.com/uc?id=1RpGvbr7SlVtAEDRJSro_1J-cR_4QbNEK)
+-->
 
 **Candle/OrderSize List** - This file will be used to acquire the list of candles and order sizes that will be tested. Currently, the format 
 of each candle/orderSize value will be read in the file as comma separated values or carriage-return separated values or a combination of
