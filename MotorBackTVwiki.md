@@ -47,7 +47,7 @@ IV. File List
 - **chromedriver.exe**		- NOT SUPPLIED - Required file for program use of the Chrome browser. 
 				      	         Download  here: http://chromedriver.chromium.org/downloads
 - **geckdriver.exe**		- NOT SUPPLIED - Required file for program use of the FireFox browser. 
-						 Download here: https://github.com/mozilla/geck
+						 Download here: https://github.com/mozilla/geckodriver/releases
 
 ![Candle Order Size List](https://drive.google.com/uc?id=1p7kMygILwog-ro6TZtjAfWU9-CmEES_a)
 
@@ -55,7 +55,7 @@ IV. File List
 
 ![FOREX Pairs](https://drive.google.com/uc?id=1RpGvbr7SlVtAEDRJSro_1J-cR_4QbNEK)
 
-![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)odriver/releases
+![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)
 
 -------------
 V. Folder List
