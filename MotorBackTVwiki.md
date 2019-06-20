@@ -48,15 +48,6 @@ IV. File List
 				      	         Download  here: http://chromedriver.chromium.org/downloads
 - **geckdriver.exe**		- NOT SUPPLIED - Required file for program use of the FireFox browser. 
 						 Download here: https://github.com/mozilla/geckodriver/releases
-
-![Candle Order Size List](https://drive.google.com/uc?id=1p7kMygILwog-ro6TZtjAfWU9-CmEES_a)
-
-![BTCUSD Pairs](https://drive.google.com/uc?id=1r-3EnZOC7bSBViqGHXHNuzqwzt3oJ4z3)
-
-![FOREX Pairs](https://drive.google.com/uc?id=1RpGvbr7SlVtAEDRJSro_1J-cR_4QbNEK)
-
-![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)
-
 -------------
 V. Folder List
 -------------
@@ -87,6 +78,13 @@ with 100 order size). The candle size value format must match what is acceptable
 - Digits for minutes, or first letter of the word for longer candles.
 - Examples: 1, 5, 30, 60, 1440, H, 2H, 6H, D, 5D, 3W, 6M
 
+![Candle Order Size List](https://drive.google.com/uc?id=1p7kMygILwog-ro6TZtjAfWU9-CmEES_a)
+
+![BTCUSD Pairs](https://drive.google.com/uc?id=1r-3EnZOC7bSBViqGHXHNuzqwzt3oJ4z3)
+
+![FOREX Pairs](https://drive.google.com/uc?id=1RpGvbr7SlVtAEDRJSro_1J-cR_4QbNEK)
+
+![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)
 -------------
 VII. Program Outputs
 -------------
