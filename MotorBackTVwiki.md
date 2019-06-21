@@ -127,7 +127,7 @@ The options become enabled when a back test is started showing three cancel/abor
 
 **Console In Action**
 
-![In Action](https://drive.google.com/uc?id=1hRG-BhjL3cGCtomEuOAnOI04k9bgkEua)
+![In Action](https://drive.google.com/uc?id=1nCUd2y79sh9jQDsw44ksE6gopss4H3J3)
 
 -------------
 IX. MS Excel Report Generator
