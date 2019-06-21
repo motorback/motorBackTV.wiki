@@ -125,6 +125,10 @@ The options become enabled when a back test is started showing three cancel/abor
                                                                                                                            
 ![MotorBackTV Live Options Tab](https://drive.google.com/uc?id=10SmuQuOAJVxjT9OyMji7MEcPH8LKoPC0)
 
+**Console In Action**
+
+![In Action](https://drive.google.com/uc?id=1OLFwrPXNExdcnIVoONus_Lu6cth9uJCs)
+
 -------------
 IX. MS Excel Report Generator
 -------------
