@@ -126,7 +126,7 @@ The options become enabled when a back test is started showing three cancel/abor
 ![MotorBackTV Live Options Tab](https://drive.google.com/uc?id=10SmuQuOAJVxjT9OyMji7MEcPH8LKoPC0)
 
 **Console In Action**
-https://drive.google.com/open?id=18v2OEkL4s_xX0IKu9iTK-PxIswi80O1R
+
 ![In Action](https://drive.google.com/uc?id=18v2OEkL4s_xX0IKu9iTK-PxIswi80O1R)
 ![In Action Gif (if not showing, try on non mobile browser](https://drive.google.com/uc?id=1nCUd2y79sh9jQDsw44ksE6gopss4H3J3)
 
