@@ -129,7 +129,6 @@ The options become enabled when a back test is started showing three cancel/abor
 
 <!--![In Action](https://drive.google.com/uc?id=1Ia2slgtr2AfTjLwws6LxutqS7DXkiSAb)
 ![In Action](https://drive.google.com/uc?id=18v2OEkL4s_xX0IKu9iTK-PxIswi80O1R)-->
-https://drive.google.com/open?id=1Ia2slgtr2AfTjLwws6LxutqS7DXkiSAb
 ![In Action Gif (if not showing, try refreshing or on a non mobile browser)](https://drive.google.com/uc?id=1Ia2slgtr2AfTjLwws6LxutqS7DXkiSAb)
 
 -------------
