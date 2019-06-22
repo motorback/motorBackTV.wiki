@@ -19,8 +19,7 @@ NOTE: Program Developed and Tested With Browser Installed At Default Locations..
 - C:\Program Files (x86)\Google\Chrome\Application\chrome.exe
 	
 ------------
-## <a name="anchor-3">III. Quick Start Directions</a>
-<!--III. Quick Start Directions-->
+III. Quick Start Directions
 ------------
 Sample configuration options and files are provided to quickly get the program running once extracted on the users PC.
 1. Download Chrome driver or FireFox driver.
