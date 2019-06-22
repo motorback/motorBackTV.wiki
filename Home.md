@@ -129,7 +129,7 @@ The options become enabled when a back test is started showing three cancel/abor
 
 <!--![In Action](https://drive.google.com/uc?id=1Ia2slgtr2AfTjLwws6LxutqS7DXkiSAb)
 ![In Action](https://drive.google.com/uc?id=18v2OEkL4s_xX0IKu9iTK-PxIswi80O1R)-->
-![In Action Gif (if gif not loading, try refreshing or try on a non mobile browser)](https://drive.google.com/uc?id=1Ia2slgtr2AfTjLwws6LxutqS7DXkiSAb)
+![In Action Gif ()](https://drive.google.com/uc?id=1Ia2slgtr2AfTjLwws6LxutqS7DXkiSAb)
 
 -------------
 IX. MS Excel Report Generator
