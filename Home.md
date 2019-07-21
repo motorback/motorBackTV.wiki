@@ -71,7 +71,9 @@ VI. Program Setup
 4. Store this file anywhere on the hard drive, the location will need to be referenced in the MotorBackTV console "Configuration" tab. For convenience, its recommended to save in the MotorBackTV program folder.
 
 **Review Configuration Settings**
-1. Double click the motorBackTV_vX.XX.jar file to open the MotorBackTV console window. A "Configuration" and a "Live Options" tab will be shown in the window. 
+1. Double click the motorBackTV_vX.XX.jar file to open the MotorBackTV console window. A "Configuration" and a "Live Options" tab will be shown in the window.
+![MotorBack Config Tab](https://drive.google.com/uc?id=1BnJztBV5aHfDPpltNxN2s4kXJSZTNMyn)
+ 
 2. The "Configuration" tab contains the settings used for each back test. Hover your cursor over the labels for more detailed information about a particular property. The "Live Options" tab contains three cancel/abort options, three lines of back test status indicators, and a back test run log console at the bottom that receives log information as the back test is in process.
 3. Input URL of Trading View chart where specified.  Be sure that the desired back test settings of this chart are saved on trading view.  The only trading view back test settings that will be modified by this program is the "Order Size" within the "Properties" tab of the settings window.
 4. Set name of back test strategy to use. The name must be identical to how it is displayed in Trading View's strategy 
@@ -85,8 +87,6 @@ pull down selection to be properly selected.
 10. Set default exchange to use if missing from pair list file.
 11. Enter access key where specified if sent one from motorbacktv@gmail.com for beta testing, otherwise, leave blank for a demo to perform a max of 15 tests at a time. Send email to motorbacktv@gmail.com if interested in beta testing.
 12. Review description of pair cycle, candle cycle, and properties window click delays. Set custom delays or leave as is. These may need to be increased later depending on browser speed. The delays are randomized within a range of +25% and -25% for the configured delay length.  Hover your cursor over the setting labels for more detailed information.
-
-Refer to console screen: https://github.com/motorback/motorBackTV/wiki#viii-motorbacktv-console-screen
 
 -------------
 VII. Program Operation
