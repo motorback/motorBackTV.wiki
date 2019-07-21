@@ -71,10 +71,10 @@ VI. Program Setup
 4. Store this file anywhere on the hard drive, the location will need to be referenced in the MotorBackTV console "Configuration" tab. For convenience, its recommended to save in the MotorBackTV program folder.
 
 **Review Configuration Settings**
-1a. Double click the motorBackTV_vX.XX.jar file to open the MotorBackTV console window. A "Configuration" and a "Live Options" tab will be shown in the window.
+1. Double click the motorBackTV_vX.XX.jar file to open the MotorBackTV console window. A "Configuration" and a "Live Options" tab will be shown in the window.
 ![MotorBack Config Tab](https://drive.google.com/uc?id=10SmuQuOAJVxjT9OyMji7MEcPH8LKoPC0)
  
-1b. The "Configuration" tab contains the settings used for each back test. Hover your cursor over the labels for more detailed information about a particular property. The "Live Options" tab contains three cancel/abort options, three lines of back test status indicators, and a back test run log console at the bottom that receives log information as the back test is in process.
+2. The "Configuration" tab contains the settings used for each back test. Hover your cursor over the labels for more detailed information about a particular property. The "Live Options" tab contains three cancel/abort options, three lines of back test status indicators, and a back test run log console at the bottom that receives log information as the back test is in process.
 3. Input URL of Trading View chart where specified.  Be sure that the desired back test settings of this chart are saved on trading view.  The only trading view back test settings that will be modified by this program is the "Order Size" within the "Properties" tab of the settings window.
 4. Set name of back test strategy to use. The name must be identical to how it is displayed in Trading View's strategy 
 pull down selection to be properly selected.
