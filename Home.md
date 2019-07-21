@@ -85,7 +85,9 @@ pull down selection to be properly selected.
 10. Set default exchange to use if missing from pair list file.
 11. Enter access key where specified if sent one from motorbacktv@gmail.com for beta testing, otherwise, leave blank for a demo to perform a max of 15 tests at a time. Send email to motorbacktv@gmail.com if interested in beta testing.
 12. Review description of pair cycle, candle cycle, and properties window click delays. Set custom delays or leave as is. These may need to be increased later depending on browser speed. The delays are randomized within a range of +25% and -25% for the configured delay length.  Hover your cursor over the setting labels for more detailed information.
-   
+
+Refer to console screen: https://github.com/motorback/motorBackTV/wiki#viii-motorbacktv-console-screen
+
 -------------
 VII. Program Operation
 -------------
