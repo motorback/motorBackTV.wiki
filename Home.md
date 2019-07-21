@@ -72,7 +72,7 @@ VI. Program Setup
 
 **Review Configuration Settings**
 1. Double click the motorBackTV_vX.XX.jar file to open the MotorBackTV console window. A "Configuration" and a "Live Options" tab will be shown in the window.
-![MotorBack Config Tab](https://drive.google.com/uc?id=1BnJztBV5aHfDPpltNxN2s4kXJSZTNMyn)
+![MotorBack Config Tab](https://drive.google.com/uc?id=10SmuQuOAJVxjT9OyMji7MEcPH8LKoPC0)
  
 2. The "Configuration" tab contains the settings used for each back test. Hover your cursor over the labels for more detailed information about a particular property. The "Live Options" tab contains three cancel/abort options, three lines of back test status indicators, and a back test run log console at the bottom that receives log information as the back test is in process.
 3. Input URL of Trading View chart where specified.  Be sure that the desired back test settings of this chart are saved on trading view.  The only trading view back test settings that will be modified by this program is the "Order Size" within the "Properties" tab of the settings window.
@@ -161,7 +161,7 @@ control center for configuring, starting, stopping back tests.  It contains two 
 **Configuration Tab**                                                                                                    
 Includes configuration properties of back tests and serves as a back test launch pad.                                      
                                                                                                                            
-![MotorBack Config Tab](https://drive.google.com/uc?id=1BnJztBV5aHfDPpltNxN2s4kXJSZTNMyn)
+![MotorBack Config Tab](https://drive.google.com/uc?id=10SmuQuOAJVxjT9OyMji7MEcPH8LKoPC0)
 
 **Live Options Tab**                                                                                                    
 The options become enabled when a back test is started showing three cancel/abort options (Stop After Current Pair, Stop After Current Candle, and ABORT NOW) and three status indicators (Current Pair, Current Candle, and Status).  Once a cancel option is clicked, depending on the custom "confirmationPrompt" setting, a prompt will show to confirm the action.  The bottom area captures the log info as it is generated during back testing. This info is also saved in the output of the motorBackRunLog file.
