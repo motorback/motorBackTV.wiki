@@ -170,8 +170,11 @@ The options become enabled when a back test is started showing three cancel/abor
 **Console In Action**
 
 <!--![In Action](https://drive.google.com/uc?id=1Ia2slgtr2AfTjLwws6LxutqS7DXkiSAb)
-![In Action](https://drive.google.com/uc?id=18v2OEkL4s_xX0IKu9iTK-PxIswi80O1R)-->
-![In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://drive.google.com/uc?id=1HMxD7kBny12IcMceU2zSezajcj8ba5SJ)
+![In Action](https://drive.google.com/uc?id=18v2OEkL4s_xX0IKu9iTK-PxIswi80O1R)
+![In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://drive.google.com/uc?id=1HMxD7kBny12IcMceU2zSezajcj8ba5SJ)-->
+![Configuration In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://drive.google.com/uc?id=1TLoG0iNFRFkKl80-SROrt1b3oZhB9qYe)                                                         
+
+![Live Options In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://drive.google.com/uc?id=18-O2zuJM88y2y6nFpzlkpiFn0xM1l6Dp)
 
 -------------
 XI. MS Excel Report Generator
