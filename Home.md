@@ -28,8 +28,24 @@ Sample configuration options and files are provided to quickly get the program r
 4. Complete the browser choice properties #5 thru #9.
 5. Click "START BACK TEST" button at bottom of console window to start back testing.
 
+-------------
+IV. MotorBackTV Console Screen
+-------------
+Double clicking the motorBackTV_vX.XX.jar file to open the MotorBackTV console screen. This window will serve as the main
+control center for configuring, starting, stopping back tests.  It contains two tabs, "Configuration" and "Live Options".
+
+**Configuration Tab**                                                                                                    
+Includes configuration properties of back tests and serves as a back test launch pad.                                      
+                                                                                                                           
+![Configuration In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://drive.google.com/uc?id=1TLoG0iNFRFkKl80-SROrt1b3oZhB9qYe)  
+
+**Live Options Tab**                                                                                                    
+The options become enabled when a back test is started showing three cancel/abort options (Stop After Current Pair, Stop After Current Candle, and ABORT NOW) and three status indicators (Current Pair, Current Candle, and Status).  Once a cancel option is clicked, depending on the custom "confirmationPrompt" setting, a prompt will show to confirm the action.  The bottom area captures the log info as it is generated during back testing. This info is also saved in the output of the motorBackRunLog file.
+                                                                                                                           
+![Live Options In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://drive.google.com/uc?id=18-O2zuJM88y2y6nFpzlkpiFn0xM1l6Dp)  
+
 ------------
-IV. File List
+V. File List
 ------------
 - **motorBackConfig.properties**		- Contains the saved back test configuration
 - **motorBackReporter_v0.1_beta.xlsm**	        - MS Excel document capable of generating detailed report of back test results
@@ -49,7 +65,7 @@ IV. File List
 - **geckdriver.exe**		- NOT SUPPLIED - Required file for program use of the FireFox browser. 
 						 Download here: https://github.com/mozilla/geckodriver/releases
 -------------
-V. Folder List
+VI. Folder List
 -------------
 - **motorBackOutputs**		- REQUIRED - Location of program output files which include four types of log files for - each test run.
 - **pairLists**			- REQUIRED - Location of pair list files
@@ -58,7 +74,7 @@ V. Folder List
 - **geckodriver-v0.23.0-win64**   	- NOT SUPPLIED - Location of geckdriver.exe which is used in conjunction with the FireFox browser
 
 -------------
-VI. Program Setup
+VII. Program Setup
 -------------
 **After Downloading "MotorBackTV_vX.XX.zip"**
 1. Unzip file to location of your choice.
@@ -71,9 +87,7 @@ VI. Program Setup
 4. Store this file anywhere on the hard drive, the location will need to be referenced in the MotorBackTV console "Configuration" tab. For convenience, its recommended to save in the MotorBackTV program folder.
 
 **Review Configuration Settings**
-1. Double click the motorBackTV_vX.XX.jar file to open the MotorBackTV console window. A "Configuration" and a "Live Options" tab will be shown in the window. The "Configuration" tab contains the settings used for each back test. Hover your cursor over the labels for more detailed information about a particular property. The "Live Options" tab contains three cancel/abort options, three lines of back test status indicators, and a back test run log console at the bottom that receives log information as the back test is in process.
-![MotorBack Config Tab](https://drive.google.com/uc?id=10SmuQuOAJVxjT9OyMji7MEcPH8LKoPC0)
-                                                                                                    
+1. Double click the motorBackTV_vX.XX.jar file to open the MotorBackTV console window. A "Configuration" and a "Live Options" tab will be shown in the window. The "Configuration" tab contains the settings used for each back test. Hover your cursor over the labels for more detailed information about a particular property. The "Live Options" tab contains three cancel/abort options, three lines of back test status indicators, and a back test run log console at the bottom that receives log information as the back test is in process.                                                                                                    
 2. Input URL of Trading View chart where specified.  Be sure that the desired back test settings of this chart are saved on trading view.  The only trading view back test settings that will be modified by this program is the "Order Size" within the "Properties" tab of the settings window.
 3. Set name of back test strategy to use. The name must be identical to how it is displayed in Trading View's strategy 
 pull down selection to be properly selected.
@@ -88,7 +102,7 @@ pull down selection to be properly selected.
 11. Review description of pair cycle, candle cycle, and properties window click delays. Set custom delays or leave as is. These may need to be increased later depending on browser speed. The delays are randomized within a range of +25% and -25% for the configured delay length.  Hover your cursor over the setting labels for more detailed information.
 
 -------------
-VII. Program Operation
+VIII. Program Operation
 -------------
 1. When settings are complete, click "START BACK TEST" and the "Live Options" tab will be activated and settings will be saved. Before the back tests begin, the configuration settings will be validated first.  If there is an issue, the field of the invalid setting will be highlighted in red. Hovering the cursor over the field will reveal directions on how to correct the setting.
 2. After successful validation, the browser of choice should open a new window and eventually navigate to the given TradingView chart once the settings are parsed successfully.
@@ -100,7 +114,7 @@ VII. Program Operation
 8. Review the "motorBackRunLog.txt" file in the "motorBackOutputs" folder for a detailed summary of the back test process.
 
 -------------
-VIII. Program Inputs
+IX. Program Inputs
 -------------
 The program takes three files for input, a properties file, a pair list file and a candle/orderSize list file.  The text files are read by the program from top to the first blank/empty line.  Any text below this blank line will not effect the operation of the program and can be used to store alternate lists and notes. The program home directory is where the location of the motorBackTV_vX.XX.jar file is saved.
 
@@ -132,7 +146,7 @@ with 100 order size). The candle size value format must match what is acceptable
 ![Candle Order Size List](https://drive.google.com/uc?id=1p7kMygILwog-ro6TZtjAfWU9-CmEES_a)
 
 -------------
-IX. Program Outputs
+X. Program Outputs
 -------------
 The program will output four files after each execution: motorBackRunLog, motorBackRunDataLog, motorBackData CSV file, and
 motorBackTradeListData CSV file. Samples of these files are provided to help potential users setup the configuration options and test 
@@ -149,23 +163,7 @@ the "Strategy Tester" window.
 file can be imported into the supplied Excel Report Generator.  See sample CSV files in "motorBackOutputs" folder.
 
 **motorBackTradeListData.csv** - This is a CSV output of the data stored in the "List of Trades" tab of the "Strategy Tester" window.  This 
-file can be imported into the supplied Excel Report Generator.  See sample CSV files in "motorBackOutputs" folder.
-
--------------
-X. MotorBackTV Console Screen
--------------
-Double clicking the motorBackTV_vX.XX.jar file to open the MotorBackTV console screen. This window will serve as the main
-control center for configuring, starting, stopping back tests.  It contains two tabs, "Configuration" and "Live Options".
-
-**Configuration Tab**                                                                                                    
-Includes configuration properties of back tests and serves as a back test launch pad.                                      
-                                                                                                                           
-![Configuration In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://drive.google.com/uc?id=1TLoG0iNFRFkKl80-SROrt1b3oZhB9qYe)  
-
-**Live Options Tab**                                                                                                    
-The options become enabled when a back test is started showing three cancel/abort options (Stop After Current Pair, Stop After Current Candle, and ABORT NOW) and three status indicators (Current Pair, Current Candle, and Status).  Once a cancel option is clicked, depending on the custom "confirmationPrompt" setting, a prompt will show to confirm the action.  The bottom area captures the log info as it is generated during back testing. This info is also saved in the output of the motorBackRunLog file.
-                                                                                                                           
-![Live Options In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://drive.google.com/uc?id=18-O2zuJM88y2y6nFpzlkpiFn0xM1l6Dp)                      
+file can be imported into the supplied Excel Report Generator.  See sample CSV files in "motorBackOutputs" folder.                    
 
 -------------
 XI. MS Excel Report Generator
