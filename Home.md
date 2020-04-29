@@ -12,7 +12,7 @@ II. PC Requirements
 - OS: Windows 7 or newer (developed/tested on Windows 10 & Windows Server 2012)                                            
   Linux and MAC support pending
 - Java: Java 8 or newer  (developed/tested on Java 8)
-- Browser: FireFox or Chrome
+- Browser: FireFox (ver. 71) or Chrome (ver. 81)
 
 NOTE: Program Developed and Tested With Browser Installed At Default Locations...
 - C:\Program Files\Mozilla Firefox\firefox.exe
