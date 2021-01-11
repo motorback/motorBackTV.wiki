@@ -145,6 +145,10 @@ with 100 order size). The candle size value format must match what is acceptable
 
 ![Candle Order Size List](https://drive.google.com/uc?id=1p7kMygILwog-ro6TZtjAfWU9-CmEES_a)
 
+**Strategy and Chart Properties Syntax** - On each candle, the program has the ability to also adjust strategy settings in the "Input" tab of "Format" settings window, and also can adjust chart symbol properties in the "Symbol" tab of "Chart Properties". See below example of the required syntax for these adjustments included in the Candle list file. The name/title of each setting needs to be spelled exactly how it appears on the site for the program to recognize it. Check box values should be set as "true" or "false".  Drop down selections should be spelled exactly as they appear in the drop down options for the program to select it.  Any settings that are not found or recognized will be reported in the log file
+
+![Strategy and Chart Properties Example](https://drive.google.com/uc?id=1xQcvkOY-9VKOfMse9upQBbxM2b2Prr8N)
+
 -------------
 X. Program Outputs
 -------------
