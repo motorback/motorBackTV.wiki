@@ -37,7 +37,7 @@ control center for configuring, starting, stopping back tests.  It contains two 
 **Configuration Tab**                                                                                                    
 Includes configuration properties of back tests and serves as a back test launch pad.                                      
                                                                                                                            
-![Configuration In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://s9.gifyu.com/images/configurationGif.md.gif)
+![Configuration In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](./misc/configurationGif.gif)
 <img src='./misc/configurationGif.gif'>  
 
 **Live Options Tab**                                                                                                    
