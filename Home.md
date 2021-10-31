@@ -37,12 +37,12 @@ control center for configuring, starting, stopping back tests.  It contains two 
 **Configuration Tab**                                                                                                    
 Includes configuration properties of back tests and serves as a back test launch pad.                                      
                                                                                                                            
-![Configuration In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://drive.google.com/uc?id=1TLoG0iNFRFkKl80-SROrt1b3oZhB9qYe)  
+![Configuration In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://s9.gifyu.com/images/configurationGif.gif)  
 
 **Live Options Tab**                                                                                                    
 The options become enabled when a back test is started showing three cancel/abort options (Stop After Current Pair, Stop After Current Candle, and ABORT NOW) and three status indicators (Current Pair, Current Candle, and Status).  Once a cancel option is clicked, depending on the custom "confirmationPrompt" setting, a prompt will show to confirm the action.  The bottom area captures the log info as it is generated during back testing. This info is also saved in the output of the motorBackRunLog file.
                                                                                                                            
-![Live Options In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://drive.google.com/uc?id=18-O2zuJM88y2y6nFpzlkpiFn0xM1l6Dp)  
+![Live Options In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://s9.gifyu.com/images/liveOptionsGif.gif)  
 
 ------------
 V. File List
