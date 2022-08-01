@@ -37,7 +37,7 @@ control center for configuring, starting, stopping back tests.  It contains two 
 **Configuration Tab**                                                                                                    
 Includes configuration properties of back tests and serves as a back test launch pad.                                      
                                                                                                                            
-![Configuration In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)](https://user-images.githubusercontent.com/45340523/139591409-ef685e60-97b6-4d9a-98f6-10781cb9d8d8.gif)
+![Configuration In Action Gif (if Gif not loading, try refreshing or try on a non mobile browser)]
 <img src='misc/configurationGif.gif' width="40" height="40">  
 
 **Live Options Tab**                                                                                                    
