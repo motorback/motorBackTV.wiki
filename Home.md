@@ -95,7 +95,7 @@ pull down selection to be properly selected.
 5. In the "candleLists" folder, create or modify a list of candle lengths (time frames) with a corresponding order size. Use the provided sample lists as a guide for formatting.  This list of candle and order sizes will be back tested for each pair in the designated pair list. Click "Browse" button to find and store the location of this file.
 6. Set browser of choice.
 7. Complete browser settings for browser of choice.  Click "Browse" button to find and set the location of required files.  Hover your cursor over the labels for more detailed information for these settings. See below two examples of acquiring the desired chrome profile.                                                                                                
-![chrome profile example](https://drive.google.com/uc?id=1aDgova7NRm9MomExhd-cXqWZw1z4GKUh)
+![chrome profile example](https://github.com/motorback/motorBackTV/blob/master/misc/chromeProfileExample.JPG?raw=true)
 8. Set program behavior for closing browser window upon test completion or error, default is "true".
 9. Set default exchange to use if missing from pair list file.
 10. Enter access key where specified if sent one from motorbacktv@gmail.com for beta testing, otherwise, leave blank for a demo to perform a max of 15 tests at a time. Send email to motorbacktv@gmail.com if interested in beta testing.
