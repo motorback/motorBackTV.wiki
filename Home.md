@@ -62,7 +62,7 @@ V. File List
 
 - **chromedriver.exe**		- NOT SUPPLIED - Required file for program use of the Chrome browser. 
 				      	         Download  here: http://chromedriver.chromium.org/downloads
-- **geckdriver.exe**		- NOT SUPPLIED - Required file for program use of the FireFox browser. 
+- **geckodriver.exe**		- NOT SUPPLIED - Required file for program use of the FireFox browser. 
 						 Download here: https://github.com/mozilla/geckodriver/releases
 -------------
 VI. Folder List
