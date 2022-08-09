@@ -127,7 +127,7 @@ currency is found, the exchange property in the configuration file will be used 
 the same format accepted in Trading View's pair search box or the pair will not be found and flagged as invalid. 
 See provided sample files.
 
-![Pairs](https://drive.google.com/uc?id=1NmL3dJYTXYKyhTFKUFrSNzCfbE5rnCAN)
+![Pairs](https://github.com/motorback/motorBackTV/blob/master/misc/pairsListExample.JPG?raw=true)
 <!--
 ![Stocks](https://drive.google.com/uc?id=1Sfz4388M7Mapq5_uV3JBCvrjI_sVfU3e)
 
@@ -143,11 +143,11 @@ with 100 order size). The candle size value format must match what is acceptable
 - Digits for minutes, or first letter of the word for longer candles.
 - Examples: 1, 5, 30, 60, 1440, H, 2H, 6H, D, 5D, 3W, 6M
 
-![Candle Order Size List](https://drive.google.com/uc?id=1p7kMygILwog-ro6TZtjAfWU9-CmEES_a)
+![Candle Order Size List](https://github.com/motorback/motorBackTV/blob/master/misc/candleListExample.JPG?raw=true)
 
 **Strategy and Chart Properties Syntax** - On each candle, the program has the ability to also adjust strategy settings in the "Input" tab of "Format" settings window, and also can adjust chart symbol properties in the "Symbol" tab of "Chart Properties". See below example of the required syntax for these adjustments included in the Candle list file. The name/title of each setting needs to be spelled exactly how it appears on the site for the program to recognize it. Check box values should be set as "true" or "false".  Drop down selections should be spelled exactly as they appear in the drop down options for the program to select it.  Any settings that are not found or recognized will be reported in the log file
 
-![Strategy and Chart Properties Example](https://drive.google.com/uc?id=1xQcvkOY-9VKOfMse9upQBbxM2b2Prr8N)
+![Strategy and Chart Properties Example](https://github.com/motorback/motorBackTV/blob/master/misc/strategiesChartProperties.PNG?raw=true)
 
 -------------
 X. Program Outputs
@@ -179,13 +179,13 @@ three button options are given, "Create Trade Summary Report", "Create Trade Lis
 report type will be the creation of a "RawData" worksheet that basically stores the data from the imported CSV file, and separate 
 worksheets for each pair that is tested. See sample CSV files in "motorBackOutputs" folder.                                
                                                                                                                            
-![reportMain](https://drive.google.com/uc?id=1bhEc0IyPYvhrdve5EhaoOP5wINnLr8AV)
+![reportMain](https://github.com/motorback/motorBackTV/blob/master/misc/reportMainPage.JPG?raw=true)
 
 **Create Trade Summary Report** - Creates a report that summarizes the Trading View "Overview" tab which includes the data points
 (Net Profit, Total Closed Trades, Percent Profitable, Profit Factor, Max Drawdown, Avg Trade, Avg No. of Bars In Trades) plotted against Order Size creating simple graphs for each data point. For example, a test with 30 pairs and 30 candles will generate a workbook with 30 worksheets that 
 includes 210 graphs (7 graphs per worksheet).
                                                                                                                             
-![tradeSummary](https://drive.google.com/uc?id=1XgycBY6TnCRqUF-_8NicFDtbXa006VkT)
+![tradeSummary](https://github.com/motorback/motorBackTV/blob/master/misc/reportTradeListChart.JPG?raw=true)
 
 **Create Trade List Report** - Creates a report which summarizes the "List of Trades" tab data that includes the data and generated 
 "Equity vs Drawdown" graphs, similar to ones that are shown in the "Overview" tab for each pair. For example, a test with 30 pairs and
@@ -194,9 +194,9 @@ limit for number of graphs that can be generated per worksheet is set at 100. Fo
 graphs will be split over multiple worksheets.  For example, a pair with 250 tested candles will require 3 worksheets. While the report
 is being generated, a progress bar will be shown with information displaying the progress status, pair by pair and candle by candle.
 
-![MotorBackTV Report Generator1](https://drive.google.com/uc?id=1RrSVyvQdGMfv0hZlIh2IbrqL6rIqe5tV)
+![MotorBackTV Report Generator1](https://github.com/motorback/motorBackTV/blob/master/misc/reportProgressIndicator.JPG?raw=true)
 
-![MotorBackTV Report Generator2](https://drive.google.com/uc?id=1rRRLFwsTS2E7v0z5eXZ_BJ_Aj_nlIS2k)
+![MotorBackTV Report Generator2](https://github.com/motorback/motorBackTV/blob/master/misc/reportTradeListChart.JPG?raw=true)
 
 NOTE: TradingView Chart History Limits:                                                                                 
         Free account - 5,000 candles/bars are available for testing                                                    
