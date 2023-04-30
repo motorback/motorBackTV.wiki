@@ -12,7 +12,7 @@ II. PC Requirements
 - OS: Windows 7 or newer (developed/tested on Windows 10 & Windows Server 2012)                                            
   Linux and MAC support pending
 - Java: Java 8 or newer  (developed/tested on Java 8)
-- Browser: FireFox (ver. 103) or Chrome (ver. 103)
+- Browser: FireFox (ver. 110) or Chrome (ver. 112)
 
 NOTE: Program Developed and Tested With Browser Installed At Default Locations...
 - C:\Program Files\Mozilla Firefox\firefox.exe
@@ -165,10 +165,10 @@ the "Strategy Tester" window.
 
 **motorBackData.csv** - This is a CSV output of the data points stored in the "Overview" tab of the "Strategy Tester" window.  This 
 file can be imported into the supplied Excel Report Generator.  See sample CSV files in "motorBackOutputs" folder.
-
+<!--
 **motorBackTradeListData.csv** - This is a CSV output of the data stored in the "List of Trades" tab of the "Strategy Tester" window.  This 
 file can be imported into the supplied Excel Report Generator.  See sample CSV files in "motorBackOutputs" folder.                    
-
+-->
 -------------
 XI. MS Excel Report Generator
 -------------
@@ -184,7 +184,7 @@ worksheets for each pair that is tested. See sample CSV files in "motorBackOutpu
 **Create Trade Summary Report** - Creates a report that summarizes the Trading View "Overview" tab which includes the data points
 (Net Profit, Total Closed Trades, Percent Profitable, Profit Factor, Max Drawdown, Avg Trade, Avg No. of Bars In Trades) plotted against Order Size creating simple graphs for each data point. For example, a test with 30 pairs and 30 candles will generate a workbook with 30 worksheets that 
 includes 210 graphs (7 graphs per worksheet).
-                                                                                                                            
+<!--                                                                                                                            
 ![tradeSummary](https://github.com/motorback/motorBackTV/blob/master/misc/reportTradeListChart.JPG?raw=true)
 
 **Create Trade List Report** - Creates a report which summarizes the "List of Trades" tab data that includes the data and generated 
@@ -197,6 +197,7 @@ is being generated, a progress bar will be shown with information displaying the
 ![MotorBackTV Report Generator1](https://github.com/motorback/motorBackTV/blob/master/misc/reportProgressIndicator.JPG?raw=true)
 
 ![MotorBackTV Report Generator2](https://github.com/motorback/motorBackTV/blob/master/misc/reportTradeListChart.JPG?raw=true)
+-->
 
 NOTE: TradingView Chart History Limits:                                                                                 
         Free account - 5,000 candles/bars are available for testing                                                    
