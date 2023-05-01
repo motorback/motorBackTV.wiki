@@ -192,8 +192,9 @@ worksheets for each pair that is tested. See sample CSV files in "motorBackOutpu
 (Net Profit, Total Closed Trades, Percent Profitable, Profit Factor, Max Drawdown, Avg Trade, Avg No. of Bars In Trades) plotted against Order Size creating simple graphs for each data point. For example, a test with 30 pairs and 30 candles will generate a workbook with 30 worksheets that 
 includes 210 graphs (7 graphs per worksheet).
 
-![reportMain](https://github.com/motorback/motorBackTV/blob/master/misc/reportSummaryChart.JPG?raw=true)
-![reportMain](https://github.com/motorback/motorBackTV/blob/master/misc/motorBackExcel6.PNG?raw=true)
+![report sorted results](https://github.com/motorback/motorBackTV/blob/master/misc/motorBackExcel6.PNG?raw=true)
+
+![summary charts](https://github.com/motorback/motorBackTV/blob/master/misc/reportSummaryChart.JPG?raw=true)
 
 <!--                                                                                                                            
 ![tradeSummary](https://github.com/motorback/motorBackTV/blob/master/misc/reportTradeListChart.JPG?raw=true)
