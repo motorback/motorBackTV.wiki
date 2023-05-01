@@ -181,15 +181,12 @@ XI. MS Excel Report Generator
 Supplied is a single MS Excel document capable of generating a detailed report of the data collected from the "Overview" and 
 "List of Trades" tabs in the "Strategy Tester" tab of Trading View.  The Excel document reads the "motorBackOutputs" folder for
 CSV files to import. This folder name must remain the same, if changed, a new one will be created. On the first tab of the Excel file,
-three button options are given, "Create Trade Summary Report", "Create Trade List Report", and "Reset Report". The result of each
-report type will be the creation of a "RawData" worksheet that basically stores the data from the imported CSV file, and separate 
-worksheets for each pair that is tested. See sample CSV files in "motorBackOutputs" folder.                                
-                                                                                                                           
+two button options are given.  For "Create Trade Summary Report", a "RawData" worksheet will be created that stores the data from the imported CSV file, a Full Sorted Results worksheet, and a separate worksheet for each pair that is tested.  The "Reset Report" option just deletes any generated worksheets taking the work book back to a new report state.  The work book will be reset anyway before the generation of a new report.
+                                              
 <!--![reportMain](https://github.com/motorback/motorBackTV/blob/master/misc/reportMainPage.JPG?raw=true)-->
 ![reportMain](https://github.com/motorback/motorBackTV/blob/master/misc/motorBackExcel5.PNG?raw=true)
 
-**Create Trade Summary Report** - Creates a report that summarizes the Trading View "Overview" tab which includes the data points
-(Net Profit, Total Closed Trades, Percent Profitable, Profit Factor, Max Drawdown, Avg Trade, Avg No. of Bars In Trades) plotted against Order Size creating simple graphs for each data point. For example, a test with 30 pairs and 30 candles will generate a workbook with 30 worksheets that 
+**Create Trade Summary Report** - Creates a report that includes one Full Results worksheet, the worksheets that follow summarize the Trading View "Overview" tab that uses data points (Net Profit, Total Closed Trades, Percent Profitable, Profit Factor, Max Drawdown, Avg Trade, Avg No. of Bars In Trades) plotted against Order Size creating simple graphs for each data point. For example, a test with 30 pairs and 30 candles will generate a workbook with 30 worksheets that 
 includes 210 graphs (7 graphs per worksheet).
 
 ![report sorted results](https://github.com/motorback/motorBackTV/blob/master/misc/motorBackExcel6.PNG?raw=true)
