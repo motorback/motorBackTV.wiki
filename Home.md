@@ -1,4 +1,4 @@
-[------------
+------------
 I. Introduction
 ------------
 This program can be used for automating back tests using trade strategies on tradingview.com  Users must have an account
@@ -48,7 +48,7 @@ The options become enabled when a back test is started showing three cancel/abor
 After the back test is completed or stopped, the results of the back test will be displayed and sorted by Net Profit for each pair.  This info is saved as a CSV in the output of the motorBackSortedResults file.
                                                                                                                    
 <!--![Results Tab PNG|width=50px](https://github.com/motorback/motorBackTV/blob/master/misc/motorBackResultsTab.PNG)-->
-<img src="https://github.com/motorback/motorBackTV/raw/master/misc/motorBackResultsTab.PNG" height="60" width="60" alt="Results Tab">
+<img src="https://github.com/motorback/motorBackTV/raw/master/misc/motorBackResultsTab.PNG" height="1080" width="950" alt="Results Tab">
 
 ------------
 V. File List
