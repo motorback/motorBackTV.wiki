@@ -185,7 +185,8 @@ three button options are given, "Create Trade Summary Report", "Create Trade Lis
 report type will be the creation of a "RawData" worksheet that basically stores the data from the imported CSV file, and separate 
 worksheets for each pair that is tested. See sample CSV files in "motorBackOutputs" folder.                                
                                                                                                                            
-![reportMain](https://github.com/motorback/motorBackTV/blob/master/misc/reportMainPage.JPG?raw=true)
+<!--![reportMain](https://github.com/motorback/motorBackTV/blob/master/misc/reportMainPage.JPG?raw=true)-->
+![reportMain](https://github.com/motorback/motorBackTV/blob/master/misc/motorBackExcel5.PNG?raw=true)
 
 **Create Trade Summary Report** - Creates a report that summarizes the Trading View "Overview" tab which includes the data points
 (Net Profit, Total Closed Trades, Percent Profitable, Profit Factor, Max Drawdown, Avg Trade, Avg No. of Bars In Trades) plotted against Order Size creating simple graphs for each data point. For example, a test with 30 pairs and 30 candles will generate a workbook with 30 worksheets that 
