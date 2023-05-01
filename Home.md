@@ -47,7 +47,7 @@ The options become enabled when a back test is started showing three cancel/abor
 **Results Tab**                                                                                                    
 After the back test is completed or stopped, the results of the back test will be displayed and sorted by Net Profit for each pair.  This info is saved as a CSV in the output of the motorBackSortedResults file.
 
-<div style="width:60px ; height:60px">                                                                                                                          
+<div style="width:60px; height:60px">                                                                                                                          
 ![Results Tab PNG (if PNG not loading, try refreshing or try on a non mobile browser)](https://github.com/motorback/motorBackTV/blob/master/misc/motorBackResultsTab.PNG)
 <div>
 
